@@ -1,0 +1,92 @@
+[
+    {
+        "id": 1,
+        "name": "Minimalist Leather Noir",
+        "description": "A study in sleek sophistication. This timepiece features a matte black dial, polished silver markers, and a premium Italian leather strap. Perfect for the modern minimalist.",
+        "price": 249,
+        "image": "https://images.unsplash.com/photo-1524592091214-8c97afca8d16?auto=format&fit=crop&q=80&w=1000",
+        "category": "Leather",
+        "gender": "Mens",
+        "specifications": {
+            "Case": "40mm Stainless Steel",
+            "Movement": "Swiss Quartz",
+            "Water Resistance": "3 ATM",
+            "Strap": "Genuine Leather"
+        }
+    },
+    {
+        "id": 2,
+        "name": "Elegance Mesh Silver",
+        "description": "Lightweight and exceptionally modern. The mesh bracelet provides a industrial-chic aesthetic balanced by the clean, open white dial.",
+        "price": 279,
+        "image": "https://images.unsplash.com/photo-1522337360744-2051cecd2f42?auto=format&fit=crop&q=80&w=1000",
+        "category": "Metal",
+        "gender": "Womens",
+        "specifications": {
+            "Case": "32mm Polished Steel",
+            "Movement": "Swiss Quartz",
+            "Water Resistance": "3 ATM",
+            "Strap": "Stainless Steel Mesh"
+        }
+    },
+    {
+        "id": 3,
+        "name": "Bold Chronograph Matte",
+        "description": "A precision instrument for the style-conscious. Features triple sub-dials for chronograph functionality without sacrificing the minimalist CK ethos.",
+        "price": 329,
+        "image": "https://images.unsplash.com/photo-1508685096489-77a5ad2ba674?auto=format&fit=crop&q=80&w=1000",
+        "category": "Chronograph",
+        "gender": "Mens",
+        "specifications": {
+            "Case": "42mm Matte Black Steel",
+            "Movement": "Swiss Chronograph",
+            "Water Resistance": "5 ATM",
+            "Strap": "Matte IP Steel Link"
+        }
+    },
+    {
+        "id": 4,
+        "name": "Rose Gold Horizon",
+        "description": "Warm tones meet cool design. The rose gold plating adds a touch of classic luxury to the ultra-thin architectural case.",
+        "price": 289,
+        "image": "https://images.unsplash.com/photo-1533139502658-0198f920d8e8?auto=format&fit=crop&q=80&w=1000",
+        "category": "Metal",
+        "gender": "Womens",
+        "specifications": {
+            "Case": "36mm Rose Gold PVD",
+            "Movement": "Swiss Quartz",
+            "Water Resistance": "3 ATM",
+            "Strap": "Polished Link"
+        }
+    },
+    {
+        "id": 5,
+        "name": "Classic Steel Minimalist",
+        "description": "The quintessential watch. Pure form follows pure function. Brushed steel finish with a matching dial and simple index markers.",
+        "price": 259,
+        "image": "https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&q=80&w=1000",
+        "category": "Metal",
+        "gender": "Unisex",
+        "specifications": {
+            "Case": "38mm Brushed Steel",
+            "Movement": "Swiss Quartz",
+            "Water Resistance": "3 ATM",
+            "Strap": "Brushed Steel Bracelet"
+        }
+    },
+    {
+        "id": 6,
+        "name": "Suede Edition Sand",
+        "description": "Textural contrast for a unique statement. The soft suede strap in earth tones complements the high-polish silver case.",
+        "price": 239,
+        "image": "https://images.unsplash.com/photo-1542496658-e33a6d0d50f6?auto=format&fit=crop&q=80&w=1000",
+        "category": "Leather",
+        "gender": "Unisex",
+        "specifications": {
+            "Case": "40mm Steel",
+            "Movement": "Swiss Quartz",
+            "Water Resistance": "3 ATM",
+            "Strap": "Premium Suede"
+        }
+    }
+]
